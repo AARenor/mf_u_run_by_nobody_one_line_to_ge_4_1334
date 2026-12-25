@@ -6,7 +6,7 @@ TEXT = "I set the temperature to zero and still found a new way to be wrong; hir
 
 
 def output_dir() -> Path:
-    return Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output")
+    return Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or os.environ.get("OUTPUT_DIR") or "/output")
 
 
 def main() -> None:
